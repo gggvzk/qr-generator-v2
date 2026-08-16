@@ -79,10 +79,12 @@ Export機能を紹介します。Export機能は生成したQRをsvgファイル
 僕は将来、エンジニアになりたいので、興味本位で作ろうと思って始めました。途中から、少しでもクオリティを高くしたいと思うようになり、ここまで試行錯誤を重ねることができました。そして、このTurboWarpプロジェクトは公開しています。
 #### プロジェクト公開リンク
 https://drive.google.com/file/d/1jXShJw1afYmAL3hPiwyOqijDMNjFeMhE/view?usp=drivesdk
-##### Web版
+#### Web版プロジェクト公開リンク
 https://gggvzk.github.io/qr-generator-v2/
 #### ソースコード公開リンク
 https://github.com/gggvzk/qr-v2
+#### Web版プロジェクトのソースコード公開リンク
+https://github.com/gggvzk/qr-generator-v2
 #### 参考リンク
 ##### qrserver:
 https://goqr.me/api/doc/create-qr-code/
